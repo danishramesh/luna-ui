@@ -2222,7 +2222,7 @@ end
 function Luna:CreateWindow(WindowSettings)
 
 	WindowSettings = Kwargify({
-		Name = "Luna UI Example Window",
+		Name = "StriveHub",
 		Subtitle = "",
 		LogoID = "6031097225",
 		LoadingEnabled = true,
